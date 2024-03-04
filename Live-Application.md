@@ -1,0 +1,1 @@
+The live application can be found here: https://nutridine.netlify.app/ 
