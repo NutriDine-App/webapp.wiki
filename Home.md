@@ -1,4 +1,4 @@
-Welcome to the NutriDine wiki!
+Welcome to the _new_ NutriDine wiki!
 Please use the Pages menu on the right to navigate the wiki.
 
 Team members:
