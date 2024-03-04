@@ -1,6 +1,7 @@
 Throughout this course, NutriDine has undergone several critical pivots as we work towards solving our user's core problem, informed eating. This page is dedicated to the journey, as well as the projection of the product. Each milestone displays the ideation, current and planned work at each stage of the course.
 
-Updated: March 3rd, 2024.
+**To view the detailed Feature List with corresponding deadlines, please visit the [Feature List Project here.](https://github.com/orgs/SENG480a-NutriDine/projects/2)**
+
  
 # Project Proposal (Jan 26, 2024)
 ### Vision
@@ -90,5 +91,5 @@ This milestone was focused on user discovery, business model development and res
 
 
 
-# Milestone #3
+# Milestone #3 (Apr 5, 2024)
 coming soon..
