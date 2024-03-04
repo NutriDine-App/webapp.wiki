@@ -1,7 +1,20 @@
 Customer Discovery was done in Several Stages
 
+## Booster Juice Out Reach
+We wanted to gauge a very rough idea of how many people care about the consumption of their macronutrients. To do this, we went to the Hillside Mall Booster Juice and posed a simple question to the employees. "As a percentage, how many customers do you think add protein to their smoothies?" The beautiful thing about this question is that Booster Juice upcharges the customer $2 for protein powder, which is essentially asking, _would you pay an extra $2 to increase your protein macronutrient._ On average, the employees reported roughly half of the customers requested the protein boost. This was a clear sign that here in Victoria, there is a significant amount of people who care about their macronutrients, even if 50% was an overestimation. 
+
 ## Early-Stage Business Analysis
-https://docs.google.com/document/d/16ysP3wYAKE43qi0PuyIM_epd01ZRykpKJ3UZRl21PNU/edit?usp=sharing 
+A comprehensive market evaluation was completed. This document explores market needs, trends and threats, and a close examination of major competitors. It also examines the position NutriDine fits in through a SWOT analysis, market strategy, financial model and recommendation.
+
+The findings in this document were very influential in redirecting NutriDine's vision towards an informed-eating, subscription-based application. 
+
+[Business Analysis Document](https://docs.google.com/document/d/16ysP3wYAKE43qi0PuyIM_epd01ZRykpKJ3UZRl21PNU/edit?usp=sharing )
+
+## Interviews
+The following interview questions were created, and then semi-structured interviews were carried out with **X** people. 
+
+[Questionnaire and Answers](https://docs.google.com/document/d/15QJtckKQONdAWStSGB3msKxu0ijxhp1E3JFuLv1cttQ/edit#heading=h.lyh6e5u2qnbs)
+
 
 ## Reddit Out-Reach
 We made the same post on two subreddits; r/nutrition and r/macros. The former is a massive community of 4.1 million members, while the latter is much smaller at 4.1 thousand members.
@@ -13,3 +26,6 @@ We made the same post on two subreddits; r/nutrition and r/macros. The former is
  #### r/macros
 <img width="278" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/74284cfe-1808-40c1-a8ec-1d1cef9eaaf8">
 <img width="277" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/d727f1a3-6982-4c78-8b69-fb194280ffb3">
+
+
+
