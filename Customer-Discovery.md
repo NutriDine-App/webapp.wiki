@@ -28,4 +28,5 @@ We made the same post on two subreddits; r/nutrition and r/macros. The former is
 <img width="277" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/d727f1a3-6982-4c78-8b69-fb194280ffb3">
 
 
-
+## Wellness Industry Findings
+ToDo
