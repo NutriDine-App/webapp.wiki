@@ -8,7 +8,9 @@ We wanted to gauge a very rough idea of how many people care about the consumpti
 ## Interviews
 The following interview questions were created, and then semi-structured interviews were carried out with **7** people. 
 
-[Questionnaire & Responses - Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfI--D-4eOGp82mIaO9Lm1XP1gFww-FAqDUXJeQwA8iADj09Q/viewform?usp=sf_link) **TODO: Update with a link that enables teachers to see responses**
+[Questionnaire & Responses - Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfI--D-4eOGp82mIaO9Lm1XP1gFww-FAqDUXJeQwA8iADj09Q/viewform?usp=sf_link) 
+
+_Note: Teaching staff many not be able to see the responses. If that occurs, we have linked the google form responses to a sheet you may view [here.](https://docs.google.com/spreadsheets/d/15a6pokRRVbXgDMSTJRxifa4A1X9sEHyO0Vy9lKgvQxY/edit#gid=145680153)_
 
 [Questionnaire Draft - Google Docs](https://docs.google.com/document/d/15QJtckKQONdAWStSGB3msKxu0ijxhp1E3JFuLv1cttQ/edit#heading=h.lyh6e5u2qnbs)
 
