@@ -8,7 +8,7 @@ We made the same post on two subreddits; r/nutrition and r/macros. The former is
 
 
 ## Interviews
-The following interview questions were created, and then semi-structured interviews were carried out with **7** people. 
+The following interview questions were created, and then semi-structured interviews were carried out with 9 people. 
 
 [Questionnaire & Responses - Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfI--D-4eOGp82mIaO9Lm1XP1gFww-FAqDUXJeQwA8iADj09Q/viewform?usp=sf_link) 
 
