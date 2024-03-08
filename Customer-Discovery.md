@@ -28,7 +28,11 @@ _Note: Teaching staff many not be able to see the responses. If that occurs, we 
 
 
 ## Wellness Industry Findings
-**ToDo**
+There is a significant number of YouTube videos with millions of views focused on selecting from chain restaurants based on their nutritional information:
+1. **Healthy Fast Food Meal Choices!:** https://youtu.be/6FQnXFi7l3Q?si=5kc8WoTh_g1UN_J_
+2. **Best Fast Food Options:** https://youtu.be/bB2qYytNOWU?si=ywFMDAGgGirAcD37
+3. **Healthy Fast Food Meal Options:** https://youtu.be/lQ0F-nAckHg?si=-MXqId4gxG5ksOOo
+4. **Healthy Fast Food Meal Choices:** https://youtu.be/ZadtlnJh6wg?si=PM1Q-IHLp-30k11x
 
 ## Early-Stage Business Analysis
 A comprehensive market evaluation was completed. This document explores market needs, trends and threats, and a close examination of major competitors. It also examines the position NutriDine fits in through a SWOT analysis, market strategy, financial model and recommendation.
