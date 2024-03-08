@@ -1,7 +1,7 @@
 Customer Discovery was done in Several Stages
 
 ## Booster Juice Out-Reach
-We wanted to gauge a very rough idea of how many people care about the consumption of their macronutrients. To do this, we went to the Hillside Mall Booster Juice and posed a simple question to the employees. "As a percentage, how many customers do you think add protein to their smoothies?" The beautiful thing about this question is that Booster Juice upcharges the customer $2 for protein powder, which is essentially asking, _would you pay an extra $2 to increase your protein macronutrient?_ On average, the employees reported roughly half of the customers requested the protein boost. This was a clear sign that here in Victoria, there is a significant amount of people who care about their macronutrients, even if 50% is a gross overestimation. 
+We wanted to gauge a very rough idea of how many people care about the consumption of their macronutrients. To do this, we went to the Hillside Mall Booster Juice and posed a simple question to the employees. "As a percentage, how many customers do you think add protein to their smoothies?" The beautiful thing about this question is that Booster Juice upcharges the customer $2 for protein powder, which is essentially asking, _Would you pay an extra $2 to increase your protein macronutrient?_ On average, the employees reported roughly half of the customers requested the protein boost. This was a clear sign that here in Victoria, there is a significant amount of people who care about their macronutrients, even if 50% is a gross overestimation. 
 
 ## Reddit Out-Reach
 We made the same post on two subreddits; r/nutrition and r/macros. The former is a massive community of 4.1 million members, while the latter is much smaller at 4.1 thousand members. This served as a sanity test to validate whether or not people experience a problem finding nutritional information when eating out.
@@ -28,11 +28,14 @@ _Note: Teaching staff many not be able to see the responses. If that occurs, we 
 
 
 ## Wellness Industry Findings
-There is a significant number of YouTube videos with millions of views focused on selecting from chain restaurants based on their nutritional information:
+There is a significant number of YouTube videos with millions of views focused on selecting from chain restaurants based on their nutritional information. Some of these videos:
 1. **Healthy Fast Food Meal Choices!:** https://youtu.be/6FQnXFi7l3Q?si=5kc8WoTh_g1UN_J_
 2. **Best Fast Food Options:** https://youtu.be/bB2qYytNOWU?si=ywFMDAGgGirAcD37
 3. **Healthy Fast Food Meal Options:** https://youtu.be/lQ0F-nAckHg?si=-MXqId4gxG5ksOOo
 4. **Healthy Fast Food Meal Choices:** https://youtu.be/ZadtlnJh6wg?si=PM1Q-IHLp-30k11x
+
+There are also papers on post-pandemic nutritional trends and based on research done by nutritional scientists at Vienna University, NutriDine aids user with at least three of the top ten nutritional trends of 2024:
+[1] N. Banov, “The top 10 nutrition trends of 2024:  moonshot pirates blog,” Moonshot Pirates, https://moonshotpirates.com/blog/the-top-10-nutrition-trends-of-2024/ (accessed Mar. 8, 2024). 
 
 ## Early-Stage Business Analysis
 A comprehensive market evaluation was completed. This document explores market needs, trends and threats, and a close examination of major competitors. It also examines the position NutriDine fits in through a SWOT analysis, market strategy, financial model and recommendation.
