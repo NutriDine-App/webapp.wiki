@@ -10,6 +10,16 @@ For example, a person who eats 3000 calories, 150g of protein, is mindful of the
 ![image](https://github.com/SENG480a-NutriDine/webapp/assets/76227136/9d24d933-e780-414e-8468-7f9c881c5af2)
 ![image](https://github.com/SENG480a-NutriDine/webapp/assets/76227136/bbb1723b-ba0f-4e71-b6f4-63d1f33f6ae8)
 
+## Restaurants Page
+If a user would like to see the nutritional values for meals at any given restaurant (this is most helpful while dining in), they can use the restaurant page to select the restaurant of their choosing, and then view all of the menu items. Once a meal is selected, they can see the full nutritional information - allowing users to make informed eating choices. 
+<img width="1050" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/85942943-d37f-415c-a4f3-05cf2c15fa25">
+
+## Browse Page
+For individuals looking for meal inspiration, they can use the Home page to find their next meal (most useful for takeout meals). Here, you can apply quick filters (such as low-calorie, or high-protein meals), look for specific food types (like sushi or salad), or you may use the search feature to apply a custom query.
+
+<img width="965" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/b2db7300-8445-4a6e-b3f9-59d497e620f9">
+
+
 
 ### Registration / Login
 Users can register and/or log in using email/password, Google auth, GitHub auth, or Twitter auth. Accounts passwords can be reset through email verification. 
