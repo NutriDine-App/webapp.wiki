@@ -1,5 +1,10 @@
 Customer Discovery was done in Several Stages
 
+## Usability Testing & User Interviews
+With the completion of our Beta application, we sought feedback from our target market. To accomplish this, we conducted usability tests, followed by conversations regarding the product that were led by the users. We began the usability test by providing a very brief introduction to NutriDine. Users were told the purpose of the app is to bring accurate nutritional information to a centralized location from hundreds of take-out and/or dine-in restaurants. From here, we silently observed the users as they created accounts and navigated the various features. We paid close attention to user emotions, product engagement, and their general demeanour. When the users felt they had sufficiently explored the app, we followed up with user-led informal conversations. The users discussed their experiences, explained their pain points, and discussed any unnecessary or missing features. Based on the **XXX** experiments conducted, we made the following conclusions.
+
+### TODO: Conclusions go here
+
 ## Booster Juice Out-Reach
 We wanted to gauge a very rough idea of how many people care about the consumption of their macronutrients. To do this, we went to the Hillside Mall Booster Juice and posed a simple question to the employees. "As a percentage, how many customers do you think add protein to their smoothies?" The beautiful thing about this question is that Booster Juice upcharges the customer $2 for protein powder, which is essentially asking, _Would you pay an extra $2 to increase your protein macronutrient?_ On average, the employees reported roughly half of the customers requested the protein boost. This was a clear sign that here in Victoria, there is a significant amount of people who care about their macronutrients, even if 50% is a gross overestimation. 
 
@@ -7,8 +12,8 @@ We wanted to gauge a very rough idea of how many people care about the consumpti
 We made the same post on two subreddits; r/nutrition and r/macros. The former is a massive community of 4.1 million members, while the latter is much smaller at 4.1 thousand members. This served as a sanity test to validate whether or not people experience a problem finding nutritional information when eating out.
 
 
-## Interviews
-The following interview questions were created, and then semi-structured interviews were carried out with 9 people. 
+## Survey
+The following interview questions were created and then answered by 9 people. 
 
 [Questionnaire & Responses - Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfI--D-4eOGp82mIaO9Lm1XP1gFww-FAqDUXJeQwA8iADj09Q/viewform?usp=sf_link) 
 
