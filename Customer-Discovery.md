@@ -19,7 +19,7 @@ With the completion of our Beta application, we sought feedback from our target 
 
 **6.** When you click on a meal, why do they all have the same photo underneath the nutrition label? (According to the NutritionIX API, this is supposed to be a photo of the meal. It does appear that very few meal items include a photo, so the user has been seeing the fallback image. This might be worth removing.)
 
-**7.** "I really like being able to filter by macronutrients, but it feels like I should also be able to filter based on my Watch List Items and there's no option to do so? I think you should also be able to filter by common criteria like gluten free, vegetarian...etc.
+**7.** "I really like being able to filter by macronutrients, but it feels like I should also be able to filter based on my Watch List Items and there's no option to do so? I think you should also be able to filter by common criteria like gluten free, vegetarian...etc."
 
 ## Booster Juice Out-Reach
 We wanted to gauge a very rough idea of how many people care about the consumption of their macronutrients. To do this, we went to the Hillside Mall Booster Juice and posed a simple question to the employees. "As a percentage, how many customers do you think add protein to their smoothies?" The beautiful thing about this question is that Booster Juice upcharges the customer $2 for protein powder, which is essentially asking, _Would you pay an extra $2 to increase your protein macronutrient?_ On average, the employees reported roughly half of the customers requested the protein boost. This was a clear sign that here in Victoria, there is a significant amount of people who care about their macronutrients, even if 50% is a gross overestimation. 
