@@ -1,9 +1,23 @@
 Customer Discovery was done in Several Stages
 
 ## Usability Testing & User Interviews
-With the completion of our Beta application, we sought feedback from our target market. To accomplish this, we conducted usability tests, followed by conversations regarding the product that were led by the users. We began the usability test by providing a very brief introduction to NutriDine. Users were told the purpose of the app is to bring accurate nutritional information to a centralized location from hundreds of take-out and/or dine-in restaurants. From here, we silently observed the users as they created accounts and navigated the various features. We paid close attention to user emotions, product engagement, and their general demeanour. When the users felt they had sufficiently explored the app, we followed up with user-led informal conversations. The users discussed their experiences, explained their pain points, and discussed any unnecessary or missing features. Based on the **XXX** experiments conducted, we made the following conclusions.
+With the completion of our Beta application, we sought feedback from our target market. To accomplish this, we conducted usability tests, followed by conversations regarding the product that were led by the users. We began the usability test by providing a very brief introduction to NutriDine. Users were told the purpose of the app is to bring accurate nutritional information to a centralized location from hundreds of take-out and/or dine-in restaurants. From here, we silently observed the users as they created accounts and navigated the various features. We paid close attention to user emotions, product engagement, and their general demeanour. When the users felt they had sufficiently explored the app, we followed up with user-led informal conversations. The users discussed their experiences, explained their pain points, and discussed any unnecessary or missing features. Based on the **2** experiments conducted, we made the following conclusions.
 
-### TODO: Conclusions go here
+### Usability Testing Conclusions
+1. What are classified as _High Protein_, _Low Calorie_ & _Low Fat_? It would be nice to be able to edit these values, but at the very least the user would like to know what the threshold is. They would also like to see more _Food Type_ options.
+
+<img width="250" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/d560d7e4-a9c5-4f3d-b3e2-c89d00b0b425">
+
+2. Select users noticed there were missing food items from the meals displayed on the Restaurant Page (this is actually a fundamental limit with the free plan of NutritionIX - the endpoint we have access to will only return 20 results, and the legitimate version of this app would not suffer from this problem.)
+
+3. Users were confused by the `Âµg` (microgram) symbol in the micronutrient Watch List.
+<img width="250" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/1792a948-061f-4eb6-8b66-922e22625df2">
+
+4. Thought the name of the app is bland. It states what the app is, but felt like "reading a description" of the product. The user recommended using something a little more catchy. Ideally one, maximum of two syllables.
+
+5. Likes the clean structure of the website, but thinks the colours are bland and could use more "pop!"
+
+6. When you click on a meal, why do they all have the same photo underneath the nutrition label? (According to the NutritionIX API, this is supposed to be a photo of the meal. It does appear that very few meal items include a photo, so the user has been seeing the fallback image. This might be worth removing.)
 
 ## Booster Juice Out-Reach
 We wanted to gauge a very rough idea of how many people care about the consumption of their macronutrients. To do this, we went to the Hillside Mall Booster Juice and posed a simple question to the employees. "As a percentage, how many customers do you think add protein to their smoothies?" The beautiful thing about this question is that Booster Juice upcharges the customer $2 for protein powder, which is essentially asking, _Would you pay an extra $2 to increase your protein macronutrient?_ On average, the employees reported roughly half of the customers requested the protein boost. This was a clear sign that here in Victoria, there is a significant amount of people who care about their macronutrients, even if 50% is a gross overestimation. 
