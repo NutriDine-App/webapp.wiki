@@ -89,7 +89,29 @@ This milestone was focused on user discovery, business model development and res
 
 
 
-
-
 # Milestone #3 (Apr 5, 2024)
-coming soon..
+### Vision
+The primary objective for milestone three was app development and usability testing. Having completed a thorough round of customer discovery and landing on a promising financial model, we set our sights on rapidly developing the application, then getting it in front of our target audience for feedback. 
+
+### Key Details
+- Created a new Backend for authentication and storing user preferences
+- Completed the Public Beta version of the app.
+- Ran Usability Tests.
+
+### Work Completed
+- Create a login & registration procedure. This includes manual sign-up, Google auth, Twitter auth, GitHub auth and password recovery (via an email reset).
+- Create a user profile page that allows users to customize their nutritional labels. This process involved creating a new database (second to NutritionIX) to store preferences.
+- Created a Browsing Page, where users can search for meals via popular filters or custom queries.
+- Created a Restaurants Page, where users can search for specific restaurants, then via all of the menu items available for nutritional information comparison.
+- Ran **XXX** Usability Tests on the Beta version of the app. We silently observed user behaviour, followed by user-led conversations about their pain points, favourite features, requests, and anything else they wanted to mention to direct our future work.
+
+### Future Work Planned
+- Meal Comparison Feature
+  - When dining in at a restaurant, it's difficult to compare menu items when the user can only have one nutritional label open at a time. 
+- Add more Browse Page Filters & allow users to customize the quick-select labels _high-protein, low-calories & low-fat_.
+
+### Problems
+- Team members had many conflicting class deadlines/priorities that resulted in missing our internal deadline for the beta release version. This reduced the amount of usability testing conducted, therefore making is less valuable than anticipated.
+
+# Final Submission (Apr 11, 2024)
+...coming soon
