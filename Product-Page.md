@@ -7,8 +7,10 @@ Additionally, users can create a _Watch List_, where they can select any micronu
 
 For example, a person who eats 3000 calories, 150g of protein, is mindful of their caffeine intake and would like to ensure they are getting at least 3000mg of calcium per day, would first set their nutritional preferences (left), then see these preferences updated in their nutritional label (right).
 
-![image](https://github.com/SENG480a-NutriDine/webapp/assets/76227136/9d24d933-e780-414e-8468-7f9c881c5af2)
-![image](https://github.com/SENG480a-NutriDine/webapp/assets/76227136/bbb1723b-ba0f-4e71-b6f4-63d1f33f6ae8)
+
+<img width="400" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/9d24d933-e780-414e-8468-7f9c881c5af2">
+<img width="400" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/bbb1723b-ba0f-4e71-b6f4-63d1f33f6ae8">
+
 
 ## Restaurants Page
 If a user would like to see the nutritional values for meals at any given restaurant (this is most helpful while dining in), they can use the restaurant page to select the restaurant of their choosing, and then view all of the menu items. Once a meal is selected, they can see the full nutritional information - allowing users to make informed eating choices. 
