@@ -11,6 +11,7 @@ With the completion of our Beta application, we sought feedback from our target 
 **2.** Select users noticed there were missing food items from the meals displayed on the Restaurant Page (this is actually a fundamental limit with the free plan of NutritionIX - the endpoint we have access to will only return 20 results, and the legitimate version of this app would not suffer from this problem.)
 
 **3.** Users were confused by the `Âµg` (microgram) symbol in the micronutrient Watch List.
+
 <img width="250" alt="image" src="https://github.com/SENG480a-NutriDine/webapp/assets/76227136/1792a948-061f-4eb6-8b66-922e22625df2">
 
 **4.** Thought the name of the app is bland. It states what the app is, but felt like "reading a description" of the product. The user recommended using something a little more catchy. Ideally one, maximum of two syllables.
