@@ -1,1 +1,1 @@
-Buy low sell high
+NutriDine uses a subscription-based payment model. After talking with users, we found the concensus was that people willing to pay for the product were willing to spend at most several dollars a month. Due to the limited number of people we have conducted final beta testing with, our first goal is to put the product in the hand of our target users and learn how much they are willing to use the applicatiuon. We are anticipating a $2/month early-adoptor pricing model, then adjusting based on market feedback.
