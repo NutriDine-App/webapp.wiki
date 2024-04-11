@@ -114,4 +114,23 @@ The primary objective for milestone three was app development and usability test
 - Team members had many conflicting class deadlines/priorities that resulted in missing our internal deadline for the beta release version. This reduced the amount of usability testing conducted, therefore making is less valuable than anticipated.
 
 # Final Submission (Apr 11, 2024)
-...coming soon
+### Goal
+Our goal for the final submission was to resolve all small bugs, update the documentation, and overall leave the project in a well-organized, functional and coherent state.
+
+### Work Completed
+- Deleted the old mobile repository wiki and updated the README.
+- Planned the next set of project features and updated our backlog of tickets.
+- Fixed many small bugs / UI papercuts based on customer discovery.
+
+# Beyond The Course
+The goal of NutriDine is to become a paid subscription application that creates a personalized environment to help users make informed dining decisions. We have broken down the remaining work as such:
+
+### Before Going to Market
+- [Complete the Usability Testing](https://github.com/orgs/SENG480a-NutriDine/projects/2/views/1?pane=issue&itemId=59472709)
+- [Rebrand the Company Name](https://github.com/SENG480a-NutriDine/mobile/issues/63)
+- [Gain full NutritionIX Access](https://github.com/orgs/SENG480a-NutriDine/projects/2/views/1?pane=issue&itemId=59471728)
+- [Make the UI More Appealing](https://github.com/orgs/SENG480a-NutriDine/projects/2/views/1?pane=issue&itemId=59353273)
+
+### Top Priority After Going to Market
+- [Allow User to Customize Home Page Filter](https://github.com/orgs/SENG480a-NutriDine/projects/2/views/1?pane=issue&itemId=59352659)
+- [Allow Micronutrient Filtration](https://github.com/orgs/SENG480a-NutriDine/projects/2/views/1?pane=issue&itemId=59353562)
