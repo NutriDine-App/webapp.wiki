@@ -3,6 +3,13 @@ Customer Discovery was done in Several Stages
 ## Usability Testing & User Interviews
 With the completion of our Beta application, we sought feedback from our target market. To accomplish this, we conducted usability tests, followed by conversations regarding the product that were led by the users. We began the usability test by providing a very brief introduction to NutriDine. Users were told the purpose of the app is to bring accurate nutritional information to a centralized location from hundreds of take-out and/or dine-in restaurants. From here, we silently observed the users as they created accounts and navigated the various features. We paid close attention to user emotions, product engagement, and their general demeanour. When the users felt they had sufficiently explored the app, we followed up with user-led informal conversations. The users discussed their experiences, explained their pain points, and discussed any unnecessary or missing features. Based on the 3 experiments conducted, we made the following conclusions.
 
+### Interviewees
+The first interview closely matched our [Samuel](https://github.com/SENG480a-NutriDine/webapp/wiki/Personas) persona. They are a male 30 year old avid mountain biker. They are financially comfortable, and actively work towards improving their fitness through deliberate exercise and nutrition. 
+
+The second interviewee most cloesly matches our [Sandra](https://github.com/SENG480a-NutriDine/webapp/wiki/Personas) persona. They are approximately 65 years old, male, and always on the move. This interviewee is not very tech literate, and has high blood pressure. They have been told to limit their processed/packaged foods to limit sodium consumption.
+
+The third interviewee most closely matches the Jackson [persona](https://github.com/SENG480a-NutriDine/webapp/wiki/Personas). They are 28 yeras old, female, and a type I diabetic. As a result, they are very mindful of their sugar consumption. 
+
 ### Usability Testing Conclusions
 **1.** What are classified as _High Protein_, _Low Calorie_ & _Low Fat_? It would be nice to be able to edit these values, but at the very least the user would like to know what the threshold is. They would also like to see more _Food Type_ options.
 
